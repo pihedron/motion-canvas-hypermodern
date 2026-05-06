@@ -1,5 +1,18 @@
 {
   "version": 0,
-  "timeEvents": [],
+  "timeEvents": [
+    {
+      "name": "analogous",
+      "targetTime": 20.208802727874623
+    },
+    {
+      "name": "multiply",
+      "targetTime": 45.509773339892774
+    },
+    {
+      "name": "revisiting",
+      "targetTime": 50.38982331506578
+    }
+  ],
   "seed": 3331744959
 }

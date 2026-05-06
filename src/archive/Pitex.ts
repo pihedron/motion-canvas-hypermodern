@@ -18,7 +18,7 @@ export class Pitex extends Latex {
 
   public *write(color: PossibleCanvasStyle, duration: number) {
     const animations = []
-    const paths = this.childAs(0).childAs(0).children() as Path[]
+    const paths = this.childAs(0)?.childAs(0)?.children() as Path[]
     const divisor = paths.length / factor
     const time = duration / divisor
 
@@ -36,7 +36,7 @@ export class Pitex extends Latex {
 
   public *unwrite(duration: number) {
     const animations = []
-    const paths = this.childAs(0).childAs(0).children() as Path[]
+    const paths = this.childAs(0)?.childAs(0)?.children() as Path[]
     const divisor = paths.length / factor
     const time = duration / divisor
 
@@ -53,7 +53,7 @@ export class Pitex extends Latex {
   }
 
   public reset(color: PossibleCanvasStyle) {
-    const paths = this.childAs(0).childAs(0).children() as Path[]
+    const paths = this.childAs(0)?.childAs(0)?.children() as Path[]
 
     for (let i = 0; i < paths.length; i++) {
       paths[i].fill(color)

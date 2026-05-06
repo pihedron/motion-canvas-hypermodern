@@ -39,7 +39,8 @@ export class Spletters extends Rect {
     return full.childAs<TxtLeaf>(0).size()
   }
 
-  edit(text: string, props?: TxtProps) {
+  edit(text: string, props: TxtProps) {
+    this.children([])
     this.text = text
     this.letters = text.split('').map((l) => new Txt({ text: l, ...props }))
     this.size(this.getDimensions(props.fontSize, props.fontFamily, text))

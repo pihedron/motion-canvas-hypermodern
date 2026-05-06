@@ -1,0 +1,7 @@
+export const RED = '#ff0e54'
+export const BLUE = '#30bbfe'
+export const GREEN = '#0cfeab'
+export const YELLOW = '#ffdc4e'
+export const BG = '#0f1b25'
+export const BG_1 = '#172938'
+export const BG_2 = '#233d53'

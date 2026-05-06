@@ -13,3 +13,8 @@ dist
 *.njsproj
 *.sln
 *.sw?
+
+*.mp4
+*.svg
+*.png
+*.wav

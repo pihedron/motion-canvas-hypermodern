@@ -1,7 +1,8 @@
 {
   "compilerOptions": {
     "jsx": "preserve",
-    "lib": ["ES2021.String", "DOM"]
+    "lib": ["ES2021.String", "DOM", "DOM.Iterable", "ES2019"],
+    "moduleResolution": "bundler"
   },
   "extends": "@motion-canvas/2d/tsconfig.project.json",
   "include": ["src"]
